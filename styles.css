@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: darkblue;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+}
+
+.category-tile {
+    background-color: navy;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 16px;
+    text-transform: uppercase;
+}
+
+.clue-tile {
+    background-color: blue;
+    color: gold;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    padding: 24px;
+    cursor: pointer;
+}
+
+.clue-tile.used {
+    background-color: gray;
+    color: transparent;
+    cursor: default;
+}
+
+#clue-section {
+    text-align: center;
+    padding-top: 25px;
+}
+
+#clue-text {
+    font-size: 40px;
+}
+
+#answer-text {
+    color: gold;
+    font-size: 32px;
+}
+
+#scores {
+    display: flex;
+    gap: 16px;
+}
